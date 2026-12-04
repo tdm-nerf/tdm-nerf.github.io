@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TDM-NeRF: Transparent Obstacle Removal via Tint-Disentangled Medium Modeling. Research project, preview video, and dataset.">
+  <meta name="theme-color" content="#ffffff">
+  <title>TDM-NeRF</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/content.js" defer></script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <h1><span class="project-name">TDM-NeRF</span><span class="paper-title">Transparent Obstacle Removal via Tint-Disentangled Medium Modeling</span></h1>
+      <div class="byline"><p id="authors" class="authors"><span class="author">Junwei Liu</span><span class="author">Yazhou Liu<sup>*</sup></span><span class="author">Zheng Wu</span><span class="author">Jitpinun Piriyataravet</span><span class="author">Vengatesan Govindaraju</span></p><p id="affiliations" class="affiliations">Nanjing University of Science and Technology<br>Xiaolingwei 200, Nanjing, 210014, China</p><p class="author-note">* Corresponding author</p></div>
+      <nav class="resources" aria-label="Paper resources">
+        <a id="paper-link" class="resource" aria-disabled="true" role="link" tabindex="0" aria-label="Paper PDF, coming soon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+          <span>Paper <span class="availability">Coming soon</span></span>
+        </a>
+        <a id="dataset-link" class="resource" aria-disabled="true" role="link" tabindex="0" aria-label="Dataset, coming soon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
+          <span>Dataset <span class="availability">Coming soon</span></span>
+        </a>
+      </nav>
+    </header>
+    <section class="video-section" aria-label="Preview video">
+      <div class="video-frame">
+        <video id="preview-video" controls playsinline preload="metadata" aria-label="TDM-NeRF preview video">
+          <source src="assets/preview.mp4#t=0.1" type="video/mp4">
+          Your browser does not support embedded video. <a href="assets/preview.mp4">Download the preview video.</a>
+        </video>
+      </div>
+      <p class="video-caption">Preview video</p>
+    </section>
+    <section class="abstract-section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Colored transparent media preserve useful background structure while altering its observed colors. Fitting these observations alone can encode the medium’s tint in a radiance field, compromising clean recovery and independent appearance editing. TDM-NeRF addresses this color attribution ambiguity through tint-disentangled medium (TDM) modeling, combining a capacity-bounded chromatic transformation with decoupled background and localization fields. Under a thin, approximately planar medium assumption with spatially uniform response and negligible refraction-induced displacement, Beer–Lambert-inspired attenuation and a bounded, Fresnel-modulated additive response explain the medium’s color influence using shared RGB parameters. A background radiance field and an independent medium localization field separate scene content from the spatial support of this transformation. Calibration establishes background and coverage references, fits the chromatic response against fixed fields, and then enables medium-covered observations to refine the background through controlled update paths. Given posed images, training masks, and a subset of medium-free training views, the resulting representation supports clean novel-view rendering, medium localization, and independent medium appearance editing. Evaluation on five synthetic and two real scenes with paired clean references yields the highest clean-background PSNR among the compared methods on all seven scenes under the evaluated configurations, including gains of 2.26 dB on MagicCube and 2.11 dB on Office over the strongest baseline for each scene. Real-scene ablations examine calibration and the use of medium-covered observations, while mask evaluation and editing examples assess the localization and control enabled by the decomposition.</p>
+    </section>
+  </main>
+</body>
+</html>
